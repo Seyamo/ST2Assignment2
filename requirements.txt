@@ -1,0 +1,7 @@
+# ST2 Assignment 2 - DSA Explorer & Visualiser
+# Only one external dependency. Install with:  pip install -r requirements.txt
+#
+# pygame 2.6.1 is the version this project was developed and tested against.
+# Slightly newer 2.6.x releases are very likely fine; if you hit an install
+# issue on your Python version, `pip install pygame` (unpinned) is acceptable.
+pygame==2.6.1
